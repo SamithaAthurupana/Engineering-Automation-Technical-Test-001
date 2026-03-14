@@ -1,0 +1,18 @@
+VALIDATION REPORT
+============================================================
+
+SUMMARY
+------------------------------------------------------------
+Valid columns: 25
+Valid beams  : 20
+Valid slabs  : 15
+Total issues : 6
+
+ISSUES
+------------------------------------------------------------
+1. Columns row 27: duplicate column ID 'C110'
+2. Columns row 28: duplicate column ID 'C105'
+3. Beams row 22: beam 'B999' references missing end column 'C999'
+4. Beams row 23: beam 'B998' start and end cannot be the same column 'C105'
+5. Slabs row 17: slab 'S350' has invalid thickness -200
+6. Slabs row 18: duplicate slab ID 'S301'

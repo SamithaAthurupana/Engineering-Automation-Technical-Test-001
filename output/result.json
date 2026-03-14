@@ -1,0 +1,373 @@
+{
+  "columns": [
+    {
+      "id": "C101",
+      "width": 400,
+      "depth": 300,
+      "level": "L2"
+    },
+    {
+      "id": "C102",
+      "width": 400,
+      "depth": 400,
+      "level": "L1"
+    },
+    {
+      "id": "C103",
+      "width": 400,
+      "depth": 500,
+      "level": "L2"
+    },
+    {
+      "id": "C104",
+      "width": 300,
+      "depth": 300,
+      "level": "L1"
+    },
+    {
+      "id": "C105",
+      "width": 400,
+      "depth": 400,
+      "level": "L2"
+    },
+    {
+      "id": "C106",
+      "width": 500,
+      "depth": 300,
+      "level": "L1"
+    },
+    {
+      "id": "C107",
+      "width": 300,
+      "depth": 400,
+      "level": "L3"
+    },
+    {
+      "id": "C108",
+      "width": 300,
+      "depth": 300,
+      "level": "L1"
+    },
+    {
+      "id": "C109",
+      "width": 500,
+      "depth": 300,
+      "level": "L1"
+    },
+    {
+      "id": "C110",
+      "width": 400,
+      "depth": 400,
+      "level": "L1"
+    },
+    {
+      "id": "C111",
+      "width": 400,
+      "depth": 500,
+      "level": "L3"
+    },
+    {
+      "id": "C112",
+      "width": 300,
+      "depth": 400,
+      "level": "L1"
+    },
+    {
+      "id": "C113",
+      "width": 500,
+      "depth": 500,
+      "level": "L3"
+    },
+    {
+      "id": "C114",
+      "width": 400,
+      "depth": 400,
+      "level": "L3"
+    },
+    {
+      "id": "C115",
+      "width": 300,
+      "depth": 300,
+      "level": "L1"
+    },
+    {
+      "id": "C116",
+      "width": 500,
+      "depth": 400,
+      "level": "L2"
+    },
+    {
+      "id": "C117",
+      "width": 400,
+      "depth": 300,
+      "level": "L1"
+    },
+    {
+      "id": "C118",
+      "width": 400,
+      "depth": 300,
+      "level": "L1"
+    },
+    {
+      "id": "C119",
+      "width": 300,
+      "depth": 300,
+      "level": "L2"
+    },
+    {
+      "id": "C120",
+      "width": 500,
+      "depth": 500,
+      "level": "L2"
+    },
+    {
+      "id": "C121",
+      "width": 300,
+      "depth": 300,
+      "level": "L1"
+    },
+    {
+      "id": "C122",
+      "width": 500,
+      "depth": 500,
+      "level": "L3"
+    },
+    {
+      "id": "C123",
+      "width": 400,
+      "depth": 500,
+      "level": "L1"
+    },
+    {
+      "id": "C124",
+      "width": 300,
+      "depth": 300,
+      "level": "L1"
+    },
+    {
+      "id": "C125",
+      "width": 500,
+      "depth": 300,
+      "level": "L2"
+    }
+  ],
+  "beams": [
+    {
+      "id": "B201",
+      "width": 300,
+      "depth": 600,
+      "start": "C123",
+      "end": "C101"
+    },
+    {
+      "id": "B202",
+      "width": 300,
+      "depth": 600,
+      "start": "C107",
+      "end": "C114"
+    },
+    {
+      "id": "B203",
+      "width": 300,
+      "depth": 500,
+      "start": "C105",
+      "end": "C122"
+    },
+    {
+      "id": "B204",
+      "width": 250,
+      "depth": 600,
+      "start": "C121",
+      "end": "C124"
+    },
+    {
+      "id": "B205",
+      "width": 250,
+      "depth": 600,
+      "start": "C125",
+      "end": "C101"
+    },
+    {
+      "id": "B206",
+      "width": 250,
+      "depth": 500,
+      "start": "C104",
+      "end": "C108"
+    },
+    {
+      "id": "B207",
+      "width": 300,
+      "depth": 600,
+      "start": "C121",
+      "end": "C108"
+    },
+    {
+      "id": "B208",
+      "width": 300,
+      "depth": 600,
+      "start": "C102",
+      "end": "C107"
+    },
+    {
+      "id": "B209",
+      "width": 250,
+      "depth": 500,
+      "start": "C124",
+      "end": "C108"
+    },
+    {
+      "id": "B210",
+      "width": 250,
+      "depth": 600,
+      "start": "C107",
+      "end": "C102"
+    },
+    {
+      "id": "B211",
+      "width": 250,
+      "depth": 500,
+      "start": "C114",
+      "end": "C125"
+    },
+    {
+      "id": "B212",
+      "width": 300,
+      "depth": 500,
+      "start": "C120",
+      "end": "C114"
+    },
+    {
+      "id": "B213",
+      "width": 300,
+      "depth": 600,
+      "start": "C107",
+      "end": "C116"
+    },
+    {
+      "id": "B214",
+      "width": 250,
+      "depth": 500,
+      "start": "C110",
+      "end": "C115"
+    },
+    {
+      "id": "B215",
+      "width": 300,
+      "depth": 500,
+      "start": "C109",
+      "end": "C113"
+    },
+    {
+      "id": "B216",
+      "width": 300,
+      "depth": 600,
+      "start": "C120",
+      "end": "C105"
+    },
+    {
+      "id": "B217",
+      "width": 250,
+      "depth": 500,
+      "start": "C109",
+      "end": "C122"
+    },
+    {
+      "id": "B218",
+      "width": 300,
+      "depth": 500,
+      "start": "C124",
+      "end": "C106"
+    },
+    {
+      "id": "B219",
+      "width": 250,
+      "depth": 600,
+      "start": "C115",
+      "end": "C124"
+    },
+    {
+      "id": "B220",
+      "width": 250,
+      "depth": 500,
+      "start": "C105",
+      "end": "C115"
+    }
+  ],
+  "slabs": [
+    {
+      "id": "S301",
+      "thickness": 220,
+      "level": "L1"
+    },
+    {
+      "id": "S302",
+      "thickness": 200,
+      "level": "L3"
+    },
+    {
+      "id": "S303",
+      "thickness": 200,
+      "level": "L3"
+    },
+    {
+      "id": "S304",
+      "thickness": 180,
+      "level": "L1"
+    },
+    {
+      "id": "S305",
+      "thickness": 180,
+      "level": "L3"
+    },
+    {
+      "id": "S306",
+      "thickness": 200,
+      "level": "L1"
+    },
+    {
+      "id": "S307",
+      "thickness": 200,
+      "level": "L3"
+    },
+    {
+      "id": "S308",
+      "thickness": 220,
+      "level": "L2"
+    },
+    {
+      "id": "S309",
+      "thickness": 200,
+      "level": "L2"
+    },
+    {
+      "id": "S310",
+      "thickness": 200,
+      "level": "L2"
+    },
+    {
+      "id": "S311",
+      "thickness": 220,
+      "level": "L2"
+    },
+    {
+      "id": "S312",
+      "thickness": 180,
+      "level": "L2"
+    },
+    {
+      "id": "S313",
+      "thickness": 180,
+      "level": "L1"
+    },
+    {
+      "id": "S314",
+      "thickness": 220,
+      "level": "L3"
+    },
+    {
+      "id": "S315",
+      "thickness": 180,
+      "level": "L1"
+    }
+  ]
+}
